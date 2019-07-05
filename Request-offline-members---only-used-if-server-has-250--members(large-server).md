@@ -1,0 +1,3 @@
+https://buildmedia.readthedocs.org/media/pdf/discordpy/v0.16.5/discordpy.pdf
+
+request_offline_members(server)This function is acoroutine.Requests previously offline members from the server to be filled up into theServer.memberscache.This function is usually not called.When the client logs on and connects to the websocket, Discord does not provide the library with offlinemembers if the number of members in the server is larger than 250.  You can check if a server is large ifServer.largeisTrue.Parametersserver(Serveror iterable) – The server to request offline members for. If thisparameter is a iterable then it is interpreted as an iterator of servers to request offline membersfor.
